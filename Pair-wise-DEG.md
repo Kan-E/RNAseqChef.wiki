@@ -1,5 +1,3 @@
-# Pair-wise DEG
-
 **Pair-wise DEG** detects and visualizes differentially expressed genes. This function executes a series of pairwise DEG analyses such as “DEG (differentially expressed gene) detection”, “clustering analysis”, and “enrichment analysis”.
 
 ## Setting
