@@ -31,3 +31,28 @@ RNAseqChef consists of the following sections:<br>
 To establish the versatility of RNAseqChef, we divided its core functions into six sections, which enabled us to handle various types of input files. <br>
 The user-interface consists of **Menu**, **Setting panel**, **Tab panel**.<br> Each section can be moved by clicking on a menu button.<br> The input files can be uploaded to the setting panel.<br> RNA-seq analysis was started automatically by clicking the tab panel in the output panel.<br> Please explore the app’s features using example data by clicking the **example button** on the setting panel.<br><br> 
 <img src="https://raw.githubusercontent.com/Kan-E/RNAseqChef/main/manual_figure/panel.png" width="800"><br>
+
+------------------------------------------------------------------------
+
+# Common rules and important notice for input file
+
+### File extension
+
+Tab-separated txt (.txt), comma-separated csv (.csv), and Excel (.xlsx) files are accepted.<br>
+
+### Duplication of gene names
+
+Be careful with the auto-correct function of Excel, which causes gene name errors.<br> Depending on the version of Excel, **gene name conversion/duplication occurs only by opening the file** (for example, March1 → 1-Mar, Marc1 → 1-Mar).<br> RNAseqChef cannot handle files that contain duplicate gene names.<br> If you edit the file in Excel, ensure no misconversions in the gene names.<br><br>
+
+------------------------------------------------------------------------
+
+# Common rules and important notice for output file
+
+### Saving data
+
+The table data and graphs were saved by pressing the download button. The table data are saved as a tab-separated txt file (. txt), and the graphs are saved as a PDF file that can be edited by Adobe Illustrator.<br> Multiple files are saved in zip format only in the batch mode of the pair-wise DEG.<br>
+
+### Adjusting the plot size
+
+You can change the figure size by adjusting “Output plot size setting for pdf” in the Setting panel.<br> The parameters can be adjusted when adjacent characters overlap in the graph or when the margins of the graph are too large.<br> If the value of the parameter is zero, it is saved at the default size.<br> The default size depends on the type of graph. For details, please refer to the pop-up in the application.<br><br>
+
