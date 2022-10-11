@@ -38,7 +38,7 @@ Batch processing can only be performed with raw count data if the following cond
 
     - A file consists of only two groups of data to be analyzed. 
     - The replication number is represented by the underline "_". 
-    - Do not use the underline "*" for anything else. In this batch mode, the resulting data can not be displayed in the output panel.
+    - Do not use the underline "_" for anything else. In this batch mode, the resulting data can not be displayed in the output panel.
 
     
 The zip files can be obtained, including clustering, MA_plot, DEG_result, DEG count data (up and down), and normalized count data, by clicking the download button. <br>
