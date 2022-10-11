@@ -14,19 +14,19 @@ If you need help, please create an issue on [Github](https://github.com/Kan-E/RN
 
 RNAseqChef consists of the following sections:<br>
 
--   **Pair-wise DEG** (Differential expression analysis for pair-wise comparison)
+-   **[Pair-wise DEG](https://github.com/Kan-E/RNAseqChef/wiki/Pair-wise-DEG)** (Differential expression analysis for pair-wise comparison)
 
--   **3 conditions DEG** (Differential expression analysis for 3 conditions multiple comparison)
+-   **[3 conditions DEG](https://github.com/Kan-E/RNAseqChef/wiki/3-conditions-DEG)** (Differential expression analysis for 3 conditions multiple comparison)
 
--   **Multi DEG** (Differential expression analysis for multiple comparison by likelihood ratio test)
+-   **[Multi DEG](https://github.com/Kan-E/RNAseqChef/wiki/Multi-DEG)** (Differential expression analysis for multiple comparison by likelihood ratio test)
 
--   **Venn diagram** (Visualization of the intersections of gene lists)
+-   **[Venn diagram](https://github.com/Kan-E/RNAseqChef/wiki/Venn-diagram)** (Visualization of the intersections of gene lists)
 
--   **Normalized count analysis** (Clustering analysis for normalized count data)
+-   **[Normalized count analysis](https://github.com/Kan-E/RNAseqChef/wiki/Normalized-count-analysis)** (Clustering analysis for normalized count data)
 
--   **Enrichment viewer** (Functional analysis of gene cluster list)
+-   **[Enrichment viewer](https://github.com/Kan-E/RNAseqChef/wiki/Enrichment-viewer)** (Functional analysis of gene cluster list)
 
--   **More**（Other useful functions, Reference, etc）
+-   **[More](https://github.com/Kan-E/RNAseqChef/wiki/More)**（Other useful functions, Reference, etc）
 
 To establish the versatility of RNAseqChef, we divided its core functions into six sections, which enabled us to handle various types of input files. <br>
 The user-interface consists of **Menu**, **Setting panel**, **Tab panel**.<br> Each section can be moved by clicking on a menu button.<br> The input files can be uploaded to the setting panel.<br> RNA-seq analysis was started automatically by clicking the tab panel in the output panel.<br> Please explore the app’s features using example data by clicking the **example button** on the setting panel.<br><br> 
