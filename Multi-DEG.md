@@ -63,7 +63,8 @@ The base mean cut-off can be set using the uploaded normalized count data, such 
 
 ### Input Data
 
-The uploaded raw count data are displayed.<br> In the case of the "Raw count data + metadata" format, the raw count data that is re-defined using the uploaded metadata. <br><br> ![multi input](manual_figure/multi input1.png){.class width="80%"}<br> 
+The uploaded raw count data are displayed.<br> In the case of the "Raw count data + metadata" format, the raw count data that is re-defined using the uploaded metadata. <br><br> 
+<img src="https://raw.githubusercontent.com/Kan-E/RNAseqChef/main/manual_figure/multi%20input1.png" width="700"><br>
 <img src="https://raw.githubusercontent.com/Kan-E/RNAseqChef/main/manual_figure/multi%20input2.png" width="700"><br>
 
 ------------------------------------------------------------------------
