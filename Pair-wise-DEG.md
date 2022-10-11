@@ -37,7 +37,7 @@ This format can be used if the above conditions are not fulfilled, for example, 
 Batch processing can only be performed with raw count data if the following conditions are satisfied.
 
     - A file consists of only two groups of data to be analyzed. 
-    - The replication number is represented by the underline "*". 
+    - The replication number is represented by the underline "_". 
     - Do not use the underline "*" for anything else. In this batch mode, the resulting data can not be displayed in the output panel.
 
     
