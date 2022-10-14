@@ -3,7 +3,7 @@
 # Outline
 
 <img src="https://raw.githubusercontent.com/Kan-E/RNAseqChef/main/manual_figure/graphical%20abstract_ver2.png" width="800"><br><br>
-RNAseqChef, RNA-seq data controller highlighting gene expression feature, a web-based platform of systematic transcriptome analysis which can automatically detect, integrate, and visualize the differentially expressed genes and their biological function without bioinformatics skills. Furthermore, Users can analyze not only a single dataset but also integrate and evaluate multiple datasets.<br> 
+RNAseqChef, RNA-seq data controller highlighting gene expression features, a web-based platform of systematic transcriptome analysis which can automatically detect, integrate, and visualize the differentially expressed genes and their biological function without bioinformatics skills. Furthermore, Users can analyze not only a single dataset but also integrate and evaluate multiple datasets.<br> 
 Publication-ready high-resolution figures (PDF files that can be edited by Illustrator) can be downloaded.<br><br>
 
 RNAseqChef can be used in the following way:<br> 
