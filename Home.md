@@ -7,7 +7,7 @@ RNAseqChef, RNA-seq data controller highlighting gene expression features, a web
 Publication-ready high-resolution figures (PDF files that can be edited by Illustrator) can be downloaded.<br><br>
 
 RNAseqChef can be used in the following way:<br> 
-1. Access the [web page](https://imeg-ku.shinyapps.io/RNAseqChef/) <br> 
+1. Access the [web page (https://imeg-ku.shinyapps.io/RNAseqChef/)](https://imeg-ku.shinyapps.io/RNAseqChef/) <br> 
 2. Execute the code described in the [Local installation](https://github.com/Kan-E/RNAseqChef#local-installation) of the [source code page](https://github.com/Kan-E/RNAseqChef). <br>
 If you need help, please create an issue on [Github](https://github.com/Kan-E/RNAseqChef/issues) or [contact us](mailto:kaneto@kumamoto-u.ac.jp). <br>
 
