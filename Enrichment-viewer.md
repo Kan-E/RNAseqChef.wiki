@@ -8,14 +8,25 @@ Enrichment viewer determines and visualizes the biological functions of the gene
 
 ### Input format
 
+## single file upload
 The format of the gene list used as input is as follows.<br>
 
-    - The first column is the gene name
+    - The first column is the gene name.
     - The second column is the corresponding group name that matches the gene name in the first column.
     - The third and subsequent columns do not affect the analysis.
 
 There is no problem even if count data is included because the third and subsequent columns do not affect the analysis.<br> The table data obtained by Venn diagram or k-means clustering can be used without changing the format.<br><br>
 <img src="https://raw.githubusercontent.com/Kan-E/RNAseqChef/main/www/input_format_enrich.png" width="400"><br>
+
+## multiple files upload
+The format of the gene list used as input is as follows.<br>
+
+    - The first column is the gene name.
+    - The second and subsequent columns do not affect the analysis.
+    - File names are used as group names.
+    - File names do not use `.` other than the extension.
+
+This format is the same as the input format of the "Venn diagram" section.
 
 ------------------------------------------------------------------------
 
