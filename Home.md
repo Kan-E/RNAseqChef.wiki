@@ -51,6 +51,8 @@ Be careful with the auto-correct function of Excel, which causes gene name error
 ### Saving data
 
 The table data and graphs were saved by pressing the download button. The table data are saved as a tab-separated txt file (. txt), and the graphs are saved as a PDF file that can be edited by Adobe Illustrator.<br> Multiple files are saved in zip format only in the batch mode of the pair-wise DEG.<br>
+You can use "**Download summary**" buttons in the setting panel for "Pair-wise DEG", "3 conditions DEG", and "Multi conditions DEG". <br>
+This button enables users to download all of the result files with just one click, making the tool even more user-friendly.
 
 ### Adjusting the plot size
 
