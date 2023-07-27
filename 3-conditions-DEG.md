@@ -36,6 +36,12 @@ This format can be used if the above conditions are not fulfilled, for example, 
 
 ------------------------------------------------------------------------
 
+#### 3. **Recode.Rdata** <br>
+
+When you previously performed 3 conditions DEG and obtained "Recode.Rdata" file by clicking the 'Download summary' button, you can use this option to skip the time-consuming EBSeq analysis.
+
+------------------------------------------------------------------------
+
 #### Species
 
 The following analysis is performed by selecting the dataset species.
