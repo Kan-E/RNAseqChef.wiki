@@ -18,7 +18,8 @@ The format of the gene list used as input is as follows.
     - File names do not use "." other than the extension.
 
 There is no problem even if count data are included, because the second and subsequent columns do not affect the analysis.<br> Venn diagram analysis of **up to seven files** is performed, and the gene list, including each intersection of the Venn diagram, can be obtained.<br><br> 
-<img src="https://raw.githubusercontent.com/Kan-E/RNAseqChef/main/www/venn_input.png" width="150">
+<img src="https://raw.githubusercontent.com/Kan-E/RNAseqChef/main/www/venn_input.png" width="500">
+
 
 #### Multiple count files（for integrated heatmap）
 
