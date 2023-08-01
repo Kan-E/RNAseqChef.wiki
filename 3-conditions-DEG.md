@@ -82,7 +82,10 @@ Three types of clustering analyses are performed: principal component analysis (
 
 Scatter plot is shown.<br> By selecting genes from the GOI list, only the GOI can be labeled among the points displayed in the volcano plot.<br> The x- and y-axis ranges could be freely changed by operating the slide bar.<br> A heatmap and boxplot of the genes selected from the GOI list are displayed.<br><br> 
 <img src="https://raw.githubusercontent.com/Kan-E/RNAseqChef/main/manual_figure/cond%203%20goi1.png" width="700"><br>
-<img src="https://raw.githubusercontent.com/Kan-E/RNAseqChef/main/manual_figure/cond%203%20goi2.png" width="700"><br>
+<img src="https://raw.githubusercontent.com/Kan-E/RNAseqChef/main/manual_figure/cond%203%20goi2.png" width="700"><br><br> 
+
+You can also select genes by drawing the box on the scatter plot.<br><br> 
+<img src="https://raw.githubusercontent.com/Kan-E/RNAseqChef/main/manual_figure/cond%203%20goi3.png" width="700"><br> 
 
 ------------------------------------------------------------------------
 
