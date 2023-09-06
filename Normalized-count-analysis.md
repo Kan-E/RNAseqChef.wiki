@@ -78,9 +78,43 @@ The heatmap and boxplot of the genes selected from the GOI list are displayed.<b
 
 ------------------------------------------------------------------------
 
+### Correlation plot
+
+Correlation analysis is performed.<br>
+There are two modes available.<br>
+
+#### Selected pair
+
+This mode displays a correlation plot for two genes of interest. You can select genes from both **Select GOI** and **Select GOI (y_axis)**. The color of the dots can be chosen from the **Color** option. If 'Sample name' is selected, the dots will be colored by groups. If 'Gene name' is chosen, they will be colored based on the expression levels of the selected genes, with blue representing low expression and red indicating high expression.
+
+You can also choose between 'Spearman’s rank correlation analysis' and 'Pearson’s correlation analysis' as the method for Correlation analysis from the **Statistics**.<br>
+<img src="https://raw.githubusercontent.com/Kan-E/RNAseqChef/main/manual_figure/norm%20corr1.png" width="700"><br>
+
+#### Screening
+
+This function calculates the correlation coefficients between genes of interest and all parameters present in the count data.
+
+- Select the gene of interest (Bait) from **Select GOI**.
+- Click **Start** to execute the analysis.
+As a result, you will obtain a correlation rank plot where the vertical axis represents correlation coefficients, and the horizontal axis represents the rank of correlations (in descending order). Genes showing positive and negative correlations will be identified based on the **padj (or pval) cut-off** value. The padj value is calculated using the BH method.
+
+Clicking on a gene of interest in the table data will display a correlation plot with the selected gene as the Bait. While it's not possible to display correlation plots for all selected genes within the browser, you can obtain all the graphs by clicking **Download correlation plot (all genes from 'select GOI')**.<br>
+<img src="https://raw.githubusercontent.com/Kan-E/RNAseqChef/main/manual_figure/norm%20corr2.png" width="700"><br>
+
+Furthermore, you can select multiple prey genes at once by enclosing the area of interest with a rectangle on the correlation rank plot. To obtain all the graphs simultaneously, simply click on **Download correlation plot (all genes from 'select GOI')**.<br>
+<img src="https://raw.githubusercontent.com/Kan-E/RNAseqChef/main/manual_figure/norm%20corr3.png" width="700"><br>
+
+------------------------------------------------------------------------
+
 ### k-means clustering
 
-k-means clustering is performed.<br> The number of clusters can be changed by operating the slide bar.<br> The table data showing the relationships between genes and clusters are displayed.<br> 
-<img src="https://raw.githubusercontent.com/Kan-E/RNAseqChef/main/manual_figure/norm%20kmeans1.png" width="700"><br>
+k-means clustering is performed.<br> 
+**Select a pair for fold change cut-off**: You can choose the condition pair for which you want to apply the Cut-off based on Fold Change.<br>
+**The number of clusters**: You can adjust the number of clusters using the slider.<br>
+To optimize server memory usage, the analysis is limited to a specific number of genes, focusing on the **Most variable genes**. If you want to analyze all genes after the FoldChange cut-off, please specify a number higher than what is displayed in **The number of genes after the filtration** under **Most variable genes**.
+The results of the k-means clustering is presented in the **k-means clustering result** panel, including a table showing the correspondence between genes and clusters.<br>
+Clicking on genes of interest will display their positions on the heatmap, along with a box plot for the selected genes.<br>
+Additionally, you can modify the order of clusters on the heatmap by using the **Order of clusters on heatmap** control.<br><br>
+<img src="https://raw.githubusercontent.com/Kan-E/RNAseqChef/main/manual_figure/norm%20k-means%202.png" width="700"><br>
 <img src="https://raw.githubusercontent.com/Kan-E/RNAseqChef/main/manual_figure/norm%20kmeans2.png" width="700"><br>
 <img src="https://raw.githubusercontent.com/Kan-E/RNAseqChef/main/manual_figure/norm%20kmeans3.png" width="700"><br>
